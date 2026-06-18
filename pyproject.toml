@@ -9,7 +9,7 @@ description = "GitHub issue collection and AI-powered analysis"
 requires-python = ">=3.13"
 dependencies = [
     "anthropic>=0.7.0",
-    "cryptography==42.0.0",
+    "cryptography==48.0.1",
     "httpx>=0.24.0",
     "mcp", # Model Context Protocol support
     "openai>=1.99.3",
